@@ -1,5 +1,5 @@
-opencv-python&gt;=4.5.0
-numpy&gt;=1.19.0
-PyQt5&gt;=5.15.0
-matplotlib&gt;=3.3.0
-pytesseract&gt;=0.3.8
+opencv-python>=4.5.0
+numpy>=1.19.0
+PyQt5>=5.15.0
+matplotlib>=3.3.0
+pytesseract>=0.3.8
