@@ -30,3 +30,6 @@ debug_output/
 
 # Environment
 .env
+
+.claude/
+.uploads/

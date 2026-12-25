@@ -28,7 +28,7 @@
 License Plate Recognition/
 ├── app.py                      # PyQt5 GUI 应用入口
 ├── license_plate_detector.py   # 核心检测与识别模块（GUI 和 CLI 共用）
-├── license.png                 # 示例测试图像
+├── license.jpg                 # 示例测试图像
 ├── requirements.txt            # Python 依赖
 ├── .gitignore
 └── README.md
@@ -56,7 +56,7 @@ pip install -r requirements.txt
 python app.py
 
 # 4. 或使用命令行
-python license_plate_detector.py --image license.png --verbose --save-debug
+python license_plate_detector.py --image license.jpg --verbose --save-debug
 ```
 
 ## GUI 使用说明
@@ -122,4 +122,8 @@ Python + OpenCV（图像处理、形态学操作）+ PyQt5（GUI）+ Tesseract O
 
 ## License
 
-MIT License
+本项目采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）。
+
+> 说明：界面依赖 PyQt5（GPL-3.0），因此整体按 GPL-3.0 发布；如需闭源或商业分发，请替换为 PySide6（LGPL）或购买 PyQt 商业许可。
+>
+> 示例图片 `license.jpg` 仅用于演示，来源不明；如涉版权可自行替换或删除。`.env.example` 仅含占位符，请勿把真实密钥提交到仓库。
